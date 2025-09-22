@@ -1,0 +1,86 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.so
+*.egg-info/
+.eggs/
+build/
+dist/
+*.egg
+pip-wheel-metadata/
+
+# Dependencias/entornos
+.venv/
+venv/
+ENV/
+env/
+.site-packages/
+
+# Herramientas y pruebas
+.pytest_cache/
+.coverage
+htmlcov/
+.cache/
+.mypy_cache/
+.pytype/
+.pyre/
+.dmypy.json
+.ipynb_checkpoints/
+
+# Tipado/linters
+.pyright/
+ruff_cache/
+
+# Logs
+*.log
+logs/
+
+# --- Config y secretos ---
+.env
+.env.*
+*.env
+.secrets/
+secrets.*
+*.key
+*.pem
+*.pfx
+*.cer
+*.crt
+*.der
+
+# --- Artefactos del proyecto (Speaking Clock) ---
+# Archivos de audio generados por TTS
+*.wav
+*.mp3
+*.ogg
+*.flac
+output/
+audio/
+tmp/
+temp/
+
+# --- IDE/Editor ---
+# VS Code
+.vscode/*
+!.vscode/extensions.json
+!.vscode/settings.sample.json
+!.vscode/launch.sample.json
+
+# JetBrains
+.idea/
+
+# Others (OS)
+.DS_Store
+Thumbs.db
+
+# --- Docker ---
+# docker-compose overrides locales
+docker-compose.override.yml
+
+# --- Azure / CLI / Credenciales locales ---
+azureprofile.json
+azureProfile.json
+azure.publishsettings
+*.auth
